@@ -1,6 +1,6 @@
-# Fidelity Lens — AI-Powered Portfolio Risk & Explainability Engine
+# QuantLens — AI-Powered Portfolio Risk & Explainability Engine
 
-Most portfolio tools tell you *that* a book is risky. **Fidelity Lens explains *why*** — with real quant analytics and an AI narrative layer that is only ever allowed to cite numbers the risk engine actually computed. No hallucinated figures, no confident-sounding guesses.
+Most portfolio tools tell you *that* a book is risky. **QuantLens explains *why*** — with real quant analytics and an AI narrative layer that is only ever allowed to cite numbers the risk engine actually computed. No hallucinated figures, no confident-sounding guesses.
 
 > **The thesis:** an evidence-backed AI trust layer on top of hard quant. The model narrates; it never invents.
 

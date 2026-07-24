@@ -49,7 +49,7 @@ export default function App() {
   return (
     <div className="app">
       <div className="header">
-        <h1>Fidelity<span className="lens"> Lens</span></h1>
+        <h1>Quant<span className="lens">Lens</span></h1>
         <span className="tag">Portfolio Risk & Explainability Engine</span>
       </div>
       <p className="subtitle">Real quant risk analytics — VaR, factor exposure, concentration — with an evidence-backed AI narrative. Numbers are computed, never hallucinated.</p>
@@ -87,7 +87,7 @@ export default function App() {
       )}
 
       <p className="muted" style={{ fontSize: 12, marginTop: 28, textAlign: 'center' }}>
-        Fidelity Lens · educational tool, not investment advice · data via Yahoo Finance
+        QuantLens · educational tool, not investment advice · data via Yahoo Finance
       </p>
     </div>
   )

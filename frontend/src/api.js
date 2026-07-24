@@ -1,4 +1,4 @@
-// Thin client for the Fidelity Lens backend. Requests are proxied to :8000 by Vite.
+// Thin client for the QuantLens backend. Requests are proxied to :8000 by Vite.
 
 async function post(path, body) {
   const res = await fetch(path, {

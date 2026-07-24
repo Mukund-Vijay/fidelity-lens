@@ -11,7 +11,7 @@ from .portfolio import parse_whatif
 from .schemas import Adjustment, ChatRequest, PortfolioRequest, WhatIfRequest
 
 app = FastAPI(
-    title="Fidelity Lens API",
+    title="QuantLens API",
     version="0.1.0",
     description="AI-powered portfolio risk & explainability engine.",
 )

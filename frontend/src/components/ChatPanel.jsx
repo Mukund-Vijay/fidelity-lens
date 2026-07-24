@@ -35,7 +35,7 @@ export default function ChatPanel({ positions, portfolioValue }) {
 
   return (
     <div className="card">
-      <h3>Ask Fidelity Lens</h3>
+      <h3>Ask QuantLens</h3>
       <div className="chat">
         <div className="chat-log" ref={logRef}>
           {messages.map((m, i) => (
