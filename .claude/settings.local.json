@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python --version)",
+      "PowerShell(py --version)",
+      "PowerShell(pip --version)",
+      "PowerShell(node --version)",
+      "PowerShell(npm --version)",
+      "PowerShell(gh --version)",
+      "PowerShell(git config --global user.name)",
+      "PowerShell(git config --global user.email)",
+      "PowerShell(winget install --id GitHub.cli --silent --accept-source-agreements --accept-package-agreements)",
+      "PowerShell(cd \"C:\\\\Users\\\\Mukund Vijay S V\\\\Desktop\\\\VS\\\\Project\\\\Fintech\"; git init -b main | Out-Null; git add -A; git commit -m \"Initial commit: Fidelity Lens MVP\" -q; Write-Output \"=== committed ===\"; git log --oneline; Write-Output \"=== files tracked ===\"; \\(git ls-files | Measure-Object -Line\\).Lines)"
+    ]
+  }
+}
