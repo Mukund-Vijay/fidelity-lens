@@ -26,5 +26,8 @@ Thumbs.db
 .idea/
 .vscode/
 
+# Claude Code local (per-user) settings
+.claude/settings.local.json
+
 # Data cache
 backend/.pricecache/
